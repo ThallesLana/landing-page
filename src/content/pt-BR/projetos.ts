@@ -34,17 +34,6 @@ const items: Project[] = [
     ],
   },
   {
-    title: 'Gabriel Silva ADV',
-    description:
-      'Site para advogado com feature flags por cliente, especialidades jurídicas, avaliações e SEO com Schema.org.',
-    categories: ['web'],
-    status: 'done',
-    stack: ['Supabase', 'Feature flags'],
-    links: [
-      { label: 'Ver site', href: 'https://gabriel-silva-adv.thalles-lana.dev', kind: 'live' },
-    ],
-  },
-  {
     title: 'Todo Uai',
     featured: true,
     description:
