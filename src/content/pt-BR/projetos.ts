@@ -73,64 +73,13 @@ const items: Project[] = [
     ],
   },
   {
-    title: 'Landing ADV',
-    description:
-      'Landing pages para escritórios de advocacia, com foco em conversão e captação de clientes.',
-    categories: ['web'],
-    status: 'done',
-    stack: ['React', 'TypeScript', 'Tailwind CSS'],
-    links: [
-      { label: 'Ver site', href: 'https://lp-advocacia.thalles-lana.dev/', kind: 'live' },
-      { label: 'Código', href: github('landing-adv'), kind: 'code' },
-    ],
-  },
-  {
-    title: 'Bora Nutrir',
-    description:
-      'Página de captação de leads para nutrição, com reCAPTCHA, Google Analytics e envio automático para Google Sheets.',
-    categories: ['web'],
-    status: 'done',
-    stack: ['React', 'TypeScript', 'Google Apps Script', 'reCAPTCHA'],
-    links: [
-      { label: 'Ver site', href: 'https://bora-nutrir.guiajuridica.com.br/', kind: 'live' },
-      { label: 'Código', href: github('bora-nutrir'), kind: 'code' },
-    ],
-  },
-  {
-    title: 'Harmonia Mental',
-    description:
-      'Página de captação de leads para psicologia, com formulário de qualificação, reCAPTCHA e envio para Google Sheets.',
-    categories: ['web'],
-    status: 'done',
-    stack: ['React', 'TypeScript', 'Google Apps Script', 'reCAPTCHA'],
-    links: [
-      { label: 'Ver site', href: 'https://harmonia-mental.guiajuridica.com.br/', kind: 'live' },
-      { label: 'Código', href: github('harmonia-mental'), kind: 'code' },
-    ],
-  },
-  {
-    title: 'Viva Leve',
-    description:
-      'Página de captação de leads para fisioterapia, com automação via Google Apps Script e qualificação de contatos.',
-    categories: ['web'],
-    status: 'done',
-    stack: ['React', 'TypeScript', 'Google Apps Script', 'reCAPTCHA'],
-    links: [
-      { label: 'Ver site', href: 'https://viva-leve.guiajuridica.com.br/', kind: 'live' },
-      { label: 'Código', href: github('viva-leve'), kind: 'code' },
-    ],
-  },
-  {
     title: 'Health Leek',
     description:
       'Site educativo feito sob encomenda para um TCC: tipos de lesão em pacientes com doenças crônicas, orientações e tratamentos.',
     categories: ['web'],
     status: 'done',
     stack: ['HTML', 'CSS', 'JavaScript'],
-    links: [
-      { label: 'Ver site', href: 'https://healthleek.thalles-lana.dev/', kind: 'live' },
-      { label: 'Código', href: github('health-leek'), kind: 'code' },
-    ],
+    links: [{ label: 'Ver site', href: 'https://healthleek.thalles-lana.dev/', kind: 'live' }],
   },
   {
     title: 'Travel Costs',
