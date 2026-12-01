@@ -42,8 +42,8 @@ const items: Project[] = [
     status: 'done',
     stack: ['Node.js', 'Express', 'MongoDB', 'OAuth2', 'React', 'TypeScript'],
     links: [
-      { label: 'App', href: 'https://app-todo-uai.thalles-lana.dev/', kind: 'live' },
-      { label: 'API', href: 'https://api-todo-uai.thalles-lana.dev/', kind: 'live' },
+      { label: 'App', href: 'https://app.todo-uai.thalles-lana.dev/', kind: 'live' },
+      { label: 'API', href: 'https://api.todo-uai.thalles-lana.dev/', kind: 'live' },
       { label: 'Landing', href: 'https://todo-uai.thalles-lana.dev/', kind: 'live' },
       { label: 'Código da API', href: github('api-todo-uai'), kind: 'code' },
       { label: 'Código do app', href: github('app-todo-uai'), kind: 'code' },
